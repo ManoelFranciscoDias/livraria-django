@@ -5,7 +5,7 @@
 groups = ["default"]
 strategy = ["inherit_metadata"]
 lock_version = "4.5.1"
-content_hash = "sha256:09a1fcb958c03cc3a3d80856da05c0d68756a489e24735d1cb581bdac9d10bf2"
+content_hash = "sha256:e36cb8cb8e15aad7e958877a4f03c90715ff10fb5c246a2cfaeab3e33ecb50b3"
 
 [[metadata.targets]]
 requires_python = "==3.12.*"
@@ -23,7 +23,7 @@ files = [
 
 [[package]]
 name = "django"
-version = "6.1.3"
+version = "6.1.4"
 requires_python = ">=3.12"
 summary = "A high-level Python web framework that encourages rapid development and clean, pragmatic design."
 groups = ["default"]
@@ -33,8 +33,8 @@ dependencies = [
     "tzdata; sys_platform == \"win32\"",
 ]
 files = [
-    {file = "django-6.1.3-py3-none-any.whl", hash = "sha256:a0530e3fdac55d34ccc5893c36f6c57d7a7083064f3d414537e51473648b3290"},
-    {file = "django-6.1.3.tar.gz", hash = "sha256:b5d2d9e35295065d13b1927b3f19a59bd119f737aa6299def14ccca1ae3c8c0d"},
+    {file = "django-6.1.4-py3-none-any.whl", hash = "sha256:941282c664a01ab88c5d895c53ddcd30bb171df880a8f21cae526823ee6ce57b"},
+    {file = "django-6.1.4.tar.gz", hash = "sha256:15426d60693e8d1cdeb73cbbb776a2222a6953cf9e16de32e303bd9581e3cbef"},
 ]
 
 [[package]]
@@ -94,6 +94,17 @@ dependencies = [
 files = [
     {file = "pyjwt-2.15.1-py3-none-any.whl", hash = "sha256:42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193"},
     {file = "pyjwt-2.15.1.tar.gz", hash = "sha256:4f259e80cdfb6b3fc18a7de51fd1ef9ec79652f25019bae68975ca2468a34df8"},
+]
+
+[[package]]
+name = "setuptools"
+version = "84.2.1"
+requires_python = ">=3.10"
+summary = "Most extensible Python build backend with support for C/C++ extension modules"
+groups = ["default"]
+files = [
+    {file = "setuptools-84.2.1-py3-none-any.whl", hash = "sha256:ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"},
+    {file = "setuptools-84.2.1.tar.gz", hash = "sha256:3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc"},
 ]
 
 [[package]]
