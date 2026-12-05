@@ -1,3 +1,4 @@
+import os
 """
 Django settings for config project.
 
@@ -39,6 +40,7 @@ INSTALLED_APPS = [
     'corsheaders',
     'rest_framework',
     'livraria',
+    'uploader',
     'usuario',
     'rest_framework_simplejwt',
     'django.contrib.staticfiles',
@@ -139,9 +141,15 @@ REST_FRAMEWORK = {
         "rest_framework.permissions.DjangoModelPermissions",
     ],
 
-    # "DEFAULT_AUTHENTICATION_CLASSES": (
-    #     "rest_framework_simplejwt.authentication.JWTAuthentication",
-    # ),
+    "DEFAULT_AUTHENTICATION_CLASSES": (
+        "rest_framework_simplejwt.authentication.JWTAuthentication",
+    ),
 }
 
 AUTH_USER_MODEL = "usuario.Usuario"
+
+# App Uploader settings
+MEDIA_URL = "http://localhost:8000/media/"
+MEDIA_ENDPOINT = "/media/"
+MEDIA_ROOT = os.path.join(BASE_DIR, "media/")
+FILE_UPLOAD_PERMISSIONS = 0o640
