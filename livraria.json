@@ -1,0 +1,396 @@
+[
+{
+  "model": "auth.group",
+  "fields": {
+    "name": "compradores",
+    "permissions": [
+      [
+        "view_autor",
+        "livraria",
+        "autor"
+      ],
+      [
+        "view_categoria",
+        "livraria",
+        "categoria"
+      ],
+      [
+        "view_editora",
+        "livraria",
+        "editora"
+      ],
+      [
+        "add_livro",
+        "livraria",
+        "livro"
+      ],
+      [
+        "change_livro",
+        "livraria",
+        "livro"
+      ],
+      [
+        "view_livro",
+        "livraria",
+        "livro"
+      ]
+    ]
+  }
+},
+{
+  "model": "auth.group",
+  "fields": {
+    "name": "administradores",
+    "permissions": [
+      [
+        "add_autor",
+        "livraria",
+        "autor"
+      ],
+      [
+        "change_autor",
+        "livraria",
+        "autor"
+      ],
+      [
+        "delete_autor",
+        "livraria",
+        "autor"
+      ],
+      [
+        "view_autor",
+        "livraria",
+        "autor"
+      ],
+      [
+        "add_categoria",
+        "livraria",
+        "categoria"
+      ],
+      [
+        "change_categoria",
+        "livraria",
+        "categoria"
+      ],
+      [
+        "delete_categoria",
+        "livraria",
+        "categoria"
+      ],
+      [
+        "view_categoria",
+        "livraria",
+        "categoria"
+      ],
+      [
+        "add_editora",
+        "livraria",
+        "editora"
+      ],
+      [
+        "change_editora",
+        "livraria",
+        "editora"
+      ],
+      [
+        "delete_editora",
+        "livraria",
+        "editora"
+      ],
+      [
+        "view_editora",
+        "livraria",
+        "editora"
+      ],
+      [
+        "add_livro",
+        "livraria",
+        "livro"
+      ],
+      [
+        "change_livro",
+        "livraria",
+        "livro"
+      ],
+      [
+        "delete_livro",
+        "livraria",
+        "livro"
+      ],
+      [
+        "view_livro",
+        "livraria",
+        "livro"
+      ]
+    ]
+  }
+},
+{
+  "model": "livraria.autor",
+  "pk": 1,
+  "fields": {
+    "nome": "Machado de Assis",
+    "email": "machado.assis@email.com"
+  }
+},
+{
+  "model": "livraria.autor",
+  "pk": 2,
+  "fields": {
+    "nome": "Clarice Lispector",
+    "email": "clarice.lispector@email.com"
+  }
+},
+{
+  "model": "livraria.autor",
+  "pk": 3,
+  "fields": {
+    "nome": "Graciliano Ramos",
+    "email": "graciliano.ramos@email.com"
+  }
+},
+{
+  "model": "livraria.autor",
+  "pk": 4,
+  "fields": {
+    "nome": "Jorge Amado",
+    "email": "jorge.amado@email.com"
+  }
+},
+{
+  "model": "livraria.categoria",
+  "pk": 1,
+  "fields": {
+    "descricao": "Romance"
+  }
+},
+{
+  "model": "livraria.categoria",
+  "pk": 2,
+  "fields": {
+    "descricao": "Suspense"
+  }
+},
+{
+  "model": "livraria.categoria",
+  "pk": 3,
+  "fields": {
+    "descricao": "Terror"
+  }
+},
+{
+  "model": "livraria.categoria",
+  "pk": 4,
+  "fields": {
+    "descricao": "Aventura"
+  }
+},
+{
+  "model": "livraria.categoria",
+  "pk": 5,
+  "fields": {
+    "descricao": "História"
+  }
+},
+{
+  "model": "livraria.categoria",
+  "pk": 6,
+  "fields": {
+    "descricao": "Ciência"
+  }
+},
+{
+  "model": "livraria.categoria",
+  "pk": 7,
+  "fields": {
+    "descricao": "Política"
+  }
+},
+{
+  "model": "livraria.editora",
+  "pk": 1,
+  "fields": {
+    "nome": "Companhia das Letras",
+    "site": "https://www.companhiadasletras.com.br"
+  }
+},
+{
+  "model": "livraria.editora",
+  "pk": 2,
+  "fields": {
+    "nome": "Editora Rocco",
+    "site": "https://www.rocco.com.br"
+  }
+},
+{
+  "model": "livraria.editora",
+  "pk": 3,
+  "fields": {
+    "nome": "Editora Record",
+    "site": "https://www.record.com.br"
+  }
+},
+{
+  "model": "livraria.editora",
+  "pk": 4,
+  "fields": {
+    "nome": "Intrínseca",
+    "site": "https://www.intrinseca.com.br"
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 1,
+  "fields": {
+    "titulo": "O magico de Oz",
+    "isbn": "5657654",
+    "quantidade": 30,
+    "preco": "299.00",
+    "categoria": 2,
+    "editora": 3,
+    "capa": null,
+    "autores": [
+      3,
+      4
+    ]
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 2,
+  "fields": {
+    "titulo": "Harry Potter",
+    "isbn": "15165",
+    "quantidade": 50,
+    "preco": "80.00",
+    "categoria": 6,
+    "editora": 3,
+    "capa": null,
+    "autores": [
+      3
+    ]
+  }
+},
+{
+  "model": "livraria.livro",
+  "pk": 3,
+  "fields": {
+    "titulo": "Entendendo Algoritmos",
+    "isbn": null,
+    "quantidade": 10,
+    "preco": "80.00",
+    "categoria": 5,
+    "editora": 3,
+    "capa": 1,
+    "autores": [
+      3
+    ]
+  }
+},
+{
+  "model": "uploader.image",
+  "pk": 1,
+  "fields": {
+    "attachment_key": "85bdcf30-f9bb-4176-919f-8e3ad779992e",
+    "public_id": "92ed13fe-541d-4fe8-9504-74c34ccfdd74",
+    "file": "images/92ed13fe-541d-4fe8-9504-74c34ccfdd74.jpg",
+    "description": "",
+    "uploaded_on": "2026-12-07T17:38:13.722Z"
+  }
+},
+{
+  "model": "uploader.image",
+  "pk": 2,
+  "fields": {
+    "attachment_key": "62701732-d1f7-41dd-807a-5a95d6f57549",
+    "public_id": "b326e46f-7716-4c9c-b36c-ca8e30e67e47",
+    "file": "images/b326e46f-7716-4c9c-b36c-ca8e30e67e47.jpg",
+    "description": "",
+    "uploaded_on": "2026-12-07T17:40:49.498Z"
+  }
+},
+{
+  "model": "usuario.usuario",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$1YZTnjZcNBIu3bbCrDeQRd$jkQ+rAnY8RnxFoP54G6A9fouB0RT6CKIq2gVJoCYhAQ=",
+    "last_login": "2026-12-05T19:51:40.278Z",
+    "is_superuser": true,
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-05T18:52:39.101Z",
+    "email": "augusto@gmail.com",
+    "cpf": null,
+    "telefone": null,
+    "data_nascimento": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "usuario.usuario",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$hGuc5XlleeE9wzCAiolTZ9$5+DDug/USbC0bhhASsW36oo6CGik8cB70ZjuVgM2ayw=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "Manoel",
+    "last_name": "Dias",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-05T18:55:41.822Z",
+    "email": "manoel2007dias@gmail.com",
+    "cpf": "139.195.059",
+    "telefone": "47989255524",
+    "data_nascimento": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "usuario.usuario",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$RN0JlgxK2ZKjrFwwvYUmpC$TBMBPtP3OmvEMXPBUgJV+zKaBj67FRqDNLYdT6/LuIk=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-05T19:01:15.431Z",
+    "email": "admin1@gmail.com",
+    "cpf": null,
+    "telefone": null,
+    "data_nascimento": null,
+    "groups": [
+      [
+        "administradores"
+      ]
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "usuario.usuario",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$34vOCauRxfsjSnImotF4As$+XGoMlWueuqKJ2cOpan0w0QUceTl9NaUlRYbhMc6fFI=",
+    "last_login": null,
+    "is_superuser": false,
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-05T19:02:02.639Z",
+    "email": "comprador@a.com",
+    "cpf": null,
+    "telefone": null,
+    "data_nascimento": null,
+    "groups": [
+      [
+        "compradores"
+      ]
+    ],
+    "user_permissions": []
+  }
+}
+]
