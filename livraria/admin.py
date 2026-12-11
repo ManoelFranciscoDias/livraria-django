@@ -31,11 +31,15 @@ class LivroAdmin(admin.ModelAdmin):
     ordering = ('titulo', 'editora', 'categoria')
     list_per_page = 25
 
+class ItensCompraInline(admin.TabularInline):
+    model = ItensCompra
+
 @admin.register(Compra)
-class Compra(admin.ModelAdmin):
+class CompraAdmin(admin.ModelAdmin):
     list_display = ("usuario", "status")
     ordering = ("-id",)
     list_per_page = 25
+    inlines = [ItensCompraInline]
 
 @admin.register(ItensCompra)
 class ItensCompraAdmin(admin.ModelAdmin):
