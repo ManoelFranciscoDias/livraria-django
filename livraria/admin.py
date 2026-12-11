@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from livraria.models import Autor, Categoria, Editora, Livro
+from livraria.models import Autor, Categoria, Editora, Livro, Compra
 
 @admin.register(Autor)
 class AutorAdmin(admin.ModelAdmin):
@@ -29,4 +29,10 @@ class LivroAdmin(admin.ModelAdmin):
     search_fields = ('titulo', 'editora__nome', 'categoria__descricao')
     list_filter = ('editora', 'categoria')
     ordering = ('titulo', 'editora', 'categoria')
+    list_per_page = 25
+
+@admin.register(Compra)
+class Compra(admin.ModelAdmin):
+    list_display = ("usuario", "status")
+    ordering = ("-id",)
     list_per_page = 25

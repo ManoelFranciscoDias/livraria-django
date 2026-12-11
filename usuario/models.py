@@ -1,11 +1,12 @@
 from django.contrib.auth.models import AbstractUser
 from django.db import models
 from django.utils.translation import gettext_lazy as _
-
+from uploader .models import Image
 from .managers import CustomUserManager
 
 
 class Usuario(AbstractUser):
+    foto = models.ForeignKey(Image, on_delete=models.SET_NULL, null=True, blank=True, default=None)
     username = None
     email = models.EmailField(_("e-mail address"), unique=True)
     cpf = models.CharField(_("CPF"), max_length=11, blank=True, null=True)
