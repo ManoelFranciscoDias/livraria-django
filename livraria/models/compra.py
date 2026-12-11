@@ -1,6 +1,7 @@
 from django.db import models
 
 from usuario.models import Usuario
+from .livro import Livro
 
 class Compra(models.Model):
     class StatusCompra(models.IntegerChoices):
@@ -11,3 +12,11 @@ class Compra(models.Model):
 
     usuario = models.ForeignKey(Usuario, on_delete=models.PROTECT, related_name="compras")
     status = models.IntegerField(choices=StatusCompra.choices,  default=StatusCompra.CARRINHO)
+
+    def __str__(self):
+        return str(self.usuario)
+
+class ItensCompra(models.Model):
+    compra = models.ForeignKey(Compra, on_delete=models.CASCADE, related_name="itens")
+    livro = models.ForeignKey(Livro, on_delete=models.PROTECT, related_name="+")
+    quantidade = models.IntegerField(default=1)
