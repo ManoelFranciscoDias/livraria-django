@@ -1,3 +1,4 @@
+from rest_framework import serializers
 from rest_framework.serializers import ModelSerializer, CharField, SerializerMethodField
 
 from livraria.models import Compra, ItensCompra
@@ -33,10 +34,11 @@ class CriarEditarItensCompraSerializer(ModelSerializer):
 
 class CriarEditarCompraSerializer(ModelSerializer):
     itens = CriarEditarItensCompraSerializer(many=True)
+    usuario = serializers.HiddenField(default=serializers.CurrentUserDefault())
 
     class Meta:
         model = Compra
-        fields = ("usuario", "itens")
+        fields = ("id", "usuario", "status", "total", "itens")
 
     def create(self, validated_data):
         itens_data = validated_data.pop("itens")
