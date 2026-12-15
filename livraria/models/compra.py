@@ -1,5 +1,5 @@
 from django.db import models
-
+from django.core.exceptions import ValidationError
 from usuario.models import Usuario
 from .livro import Livro
 
@@ -29,3 +29,12 @@ class ItensCompra(models.Model):
 
     def __str__(self):
         return f"{self.quantidade}x {self.livro}"
+
+    def clean(self):
+        super().clean()
+
+        if self.livro_id and self.quantidade is not None:
+            if self.quantidade > (self.livro.quantidade or 0):
+                raise ValidationError({
+                    "quantidade": "Quantidade solicitada não disponível em estoque."
+                })
