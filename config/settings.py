@@ -30,6 +30,7 @@ INSTALLED_APPS = [
     "usuario",
     "drf_spectacular",
     "rest_framework_simplejwt",
+    "django_filters",
     "django.contrib.staticfiles",
 ]
 
