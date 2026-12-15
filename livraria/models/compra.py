@@ -19,13 +19,14 @@ class Compra(models.Model):
 
     @property
     def total(self):
-        return sum(item.livro.preco * item.quantidade for item in self.itens.select_related("livro"))
+        return sum(item.preco_item * item.quantidade for item in self.itens.all())
 
 
 class ItensCompra(models.Model):
     compra = models.ForeignKey(Compra, on_delete=models.CASCADE, related_name="itens")
     livro = models.ForeignKey(Livro, on_delete=models.PROTECT, related_name="+")
     quantidade = models.PositiveIntegerField(default=1)
+    preco_item = models.DecimalField(max_digits=10, decimal_places=2, default=0)
 
     def __str__(self):
         return f"{self.quantidade}x {self.livro}"
